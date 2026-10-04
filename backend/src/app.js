@@ -25,8 +25,8 @@ app.use("/api/v1/users", userRoutes);
 const start=async()=>{
     app.set("mongo_user")
     const connectionDb = await
-     mongoose.connect("mongodb+srv://mamtachauhan6386_db_user:mFORXPRpiopounQY@cluster0.7e0ltz6.mongodb.net/")
-   
+    //  mongoose.connect("mongodb+srv://mamtachauhan6386_db_user:mFORXPRpiopounQY@cluster0.7e0ltz6.mongodb.net/")
+mongoose.connect("mongodb+srv://mamtachauhan6386_db_user:<db_password>@cluster0.7e0ltz6.mongodb.net/?appName=Cluster0")   
     console.log(`MONGO Connected DB HOst:${connectionDb.connection.host}`)
     server.listen(app.get("port") ,()=>{
         console.log("Listening on Port 8000")
